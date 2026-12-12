@@ -6,6 +6,10 @@ DisplayStrings = (
 eigengrau
 THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG
 012345269789
+?`ıiȷi!
+@#$%^&*()_+
+<>-=[]{}/backslash |//,.:\";'
+
 
 
 ",
@@ -4377,7 +4381,7 @@ unicode = 104;
 },
 {
 glyphname = i;
-lastChange = "2026-12-11 06:19:42 +0000";
+lastChange = "2026-12-12 06:03:09 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -4401,21 +4405,23 @@ width = 600;
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-ref = idotless;
-},
-{
 closed = 1;
 nodes = (
-(175,640,l),
-(175,740,l),
-(75,740,l),
-(75,640,l),
+(180,630,l),
+(180,740,l),
+(70,740,l),
+(70,630,l),
 );
+},
+{
+ref = idotless;
 },
 );
 width = 250;
 },
 );
+metricLeft = "idotless-5";
+metricRight = "-dotless-5";
 unicode = 105;
 },
 {
@@ -4570,7 +4576,7 @@ unicode = 307;
 },
 {
 glyphname = j;
-lastChange = "2026-12-11 09:46:28 +0000";
+lastChange = "2026-12-12 06:05:47 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -4599,23 +4605,23 @@ ref = jdotless;
 {
 closed = 1;
 nodes = (
-(210,640,l),
-(210,740,l),
-(110,740,l),
-(110,640,l),
+(195,630,l),
+(195,740,l),
+(85,740,l),
+(85,630,l),
 );
 },
 );
-width = 305;
+width = 265;
 },
 );
 metricLeft = jdotless;
-metricRight = jdotless;
+metricRight = "jdotless-5";
 unicode = 106;
 },
 {
 glyphname = jdotless;
-lastChange = "2026-12-11 09:46:23 +0000";
+lastChange = "2026-12-12 06:07:37 +0000";
 layers = (
 {
 background = {
@@ -4675,22 +4681,22 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(150,-200,o),
-(210,-180,o),
-(210,-40,cs),
-(210,520,l),
-(110,520,l),
-(110,-40,ls),
-(110,-110,o),
-(80,-120,o),
-(10,-120,cs),
-(-10,-120,l),
-(-10,-200,l),
-(10,-200,ls),
+(130,-200,o),
+(190,-180,o),
+(190,-40,cs),
+(190,520,l),
+(90,520,l),
+(90,-40,ls),
+(90,-110,o),
+(60,-120,o),
+(-10,-120,cs),
+(-30,-120,l),
+(-30,-200,l),
+(-10,-200,ls),
 );
 },
 );
-width = 285;
+width = 265;
 },
 );
 metricRight = l;
@@ -5044,7 +5050,7 @@ unicode = 109;
 },
 {
 glyphname = n;
-lastChange = "2026-12-11 09:48:54 +0000";
+lastChange = "2026-12-12 05:29:42 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -5914,7 +5920,7 @@ unicode = 355;
 },
 {
 glyphname = u;
-lastChange = "2026-12-11 09:48:49 +0000";
+lastChange = "2026-12-12 05:29:42 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -7815,7 +7821,7 @@ unicode = 8230;
 },
 {
 glyphname = exclam;
-lastChange = "2026-12-09 10:58:47 +0000";
+lastChange = "2026-12-12 06:06:21 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -7843,6 +7849,26 @@ width = 600;
 },
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(355,0,l),
+(355,110,l),
+(245,110,l),
+(245,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(340,220,l),
+(360,740,l),
+(240,740,l),
+(260,220,l),
+);
+},
+);
 width = 600;
 },
 );
@@ -7865,7 +7891,7 @@ unicode = 161;
 },
 {
 glyphname = question;
-lastChange = "2026-12-09 10:58:47 +0000";
+lastChange = "2026-12-12 06:06:38 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -7873,7 +7899,51 @@ width = 600;
 },
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(300,220,l),
+(300,280,o),
+(320,315,o),
+(360,335,c),
+(400,355,l),
+(440,375,o),
+(510,422,o),
+(510,542,cs),
+(510,662,o),
+(410,742,o),
+(270,742,cs),
+(130,742,o),
+(42,662,o),
+(30,542,c),
+(130,542,l),
+(142,602,o),
+(180,662,o),
+(270,662,cs),
+(360,662,o),
+(410,602,o),
+(410,542,cs),
+(410,482,o),
+(390,447,o),
+(350,427,c),
+(310,407,l),
+(270,387,o),
+(200,340,o),
+(200,220,c),
+);
+},
+{
+closed = 1;
+nodes = (
+(305,0,l),
+(305,110,l),
+(195,110,l),
+(195,0,l),
+);
+},
+);
+width = 560;
 },
 );
 unicode = 63;
@@ -10637,7 +10707,7 @@ unicode = 824;
 },
 {
 glyphname = grave;
-lastChange = "2026-12-09 11:03:16 +0000";
+lastChange = "2026-12-12 05:54:26 +0000";
 layers = (
 {
 layerId = "CE14FEE2-4633-4250-A4E0-1AF543DB2EFE";
@@ -10656,7 +10726,18 @@ width = 600;
 },
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(220,520,l),
+(140,740,l),
+(20,740,l),
+(140,520,l),
+);
+},
+);
+width = 240;
 },
 );
 unicode = 96;
