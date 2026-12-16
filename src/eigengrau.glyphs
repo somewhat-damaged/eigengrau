@@ -6,7 +6,7 @@ DisplayStrings = (
 UJoOCGS$
 Q&~
 2S$?
-Helwetica 
+Hwelvetica 
 lVlWl lwl lnl
 kK
 
@@ -3781,7 +3781,7 @@ unicode = 273;
 },
 {
 glyphname = e;
-lastChange = "2026-12-16 13:14:26 +0000";
+lastChange = "2026-12-16 13:17:54 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3827,7 +3827,7 @@ nodes = (
 );
 },
 );
-width = 580;
+width = 575;
 },
 {
 background = {
@@ -3886,11 +3886,10 @@ nodes = (
 );
 },
 );
-width = 600;
+width = 595;
 },
 );
 metricLeft = o;
-metricRight = o;
 unicode = 101;
 },
 {
