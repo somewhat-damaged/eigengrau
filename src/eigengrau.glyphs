@@ -2,7 +2,7 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-"XVYWxvyw
+"aoXVYWxvyw
 NMkK",
 );
 axes = (
@@ -2564,7 +2564,7 @@ unicode = 90;
 },
 {
 glyphname = a;
-lastChange = "2026-12-17 09:09:07 +0000";
+lastChange = "2026-12-17 15:25:37 +0000";
 layers = (
 {
 anchors = (
@@ -2643,7 +2643,7 @@ pos = (463,0);
 },
 {
 name = top;
-pos = (280,520);
+pos = (285,520);
 },
 );
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -2729,7 +2729,7 @@ unicode = 226;
 },
 {
 glyphname = adieresis;
-lastChange = "2026-12-17 09:09:40 +0000";
+lastChange = "2026-12-17 15:25:42 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -2751,7 +2751,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (130,0);
+pos = (135,0);
 ref = dieresiscomb;
 },
 );
@@ -2762,7 +2762,7 @@ unicode = 228;
 },
 {
 glyphname = agrave;
-lastChange = "2026-12-17 11:01:38 +0000";
+lastChange = "2026-12-17 15:25:42 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -2784,7 +2784,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (130,0);
+pos = (135,0);
 ref = gravecomb;
 },
 );
