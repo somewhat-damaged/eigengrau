@@ -4,7 +4,7 @@
 DisplayStrings = (
 "123567890
 UJoOCGS$
-̇ıȷij",
+?̇ıȷij",
 );
 axes = (
 {
@@ -3539,7 +3539,7 @@ unicode = 104;
 },
 {
 glyphname = i;
-lastChange = "2026-12-17 06:40:39 +0000";
+lastChange = "2026-12-17 06:45:09 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3558,16 +3558,11 @@ width = 250;
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-closed = 1;
-nodes = (
-(200,600,l),
-(200,740,l),
-(60,740,l),
-(60,600,l),
-);
+ref = idotless;
 },
 {
-ref = idotless;
+pos = (-20,0);
+ref = dotaccentcomb;
 },
 );
 width = 260;
@@ -3725,7 +3720,7 @@ unicode = 307;
 },
 {
 glyphname = j;
-lastChange = "2026-12-17 06:41:03 +0000";
+lastChange = "2026-12-17 06:45:11 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3747,16 +3742,11 @@ shapes = (
 ref = jdotless;
 },
 {
-closed = 1;
-nodes = (
-(210,600,l),
-(210,740,l),
-(70,740,l),
-(70,600,l),
-);
+pos = (-20,0);
+ref = dotaccentcomb;
 },
 );
-width = 270;
+width = 260;
 },
 );
 metricLeft = jdotless;
@@ -10010,7 +10000,7 @@ unicode = 776;
 },
 {
 glyphname = dotaccentcomb;
-lastChange = "2026-12-17 06:39:23 +0000";
+lastChange = "2026-12-17 06:45:04 +0000";
 layers = (
 {
 anchors = (
@@ -10038,7 +10028,28 @@ nodes = (
 width = 300;
 },
 {
+anchors = (
+{
+name = _top;
+pos = (150,520);
+},
+{
+name = top;
+pos = (150,740);
+},
+);
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
+shapes = (
+{
+closed = 1;
+nodes = (
+(220,600,l),
+(220,740,l),
+(80,740,l),
+(80,600,l),
+);
+},
+);
 width = 300;
 },
 );
