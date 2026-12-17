@@ -7,6 +7,7 @@ DisplayStrings = (
 ̀ìàèùò
 ́í
 °",
+Q,
 );
 axes = (
 {
@@ -16,6 +17,12 @@ tag = wght;
 {
 name = Slant;
 tag = slnt;
+},
+);
+customParameters = (
+{
+name = "Use Typo Metrics";
+value = 1;
 },
 );
 date = "2026-11-04 10:42:35 +0000";
@@ -1693,7 +1700,7 @@ unicode = 222;
 },
 {
 glyphname = Q;
-lastChange = "2026-12-17 05:45:15 +0000";
+lastChange = "2026-12-17 13:38:15 +0000";
 layers = (
 {
 guides = (
@@ -1719,10 +1726,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(582,-80,l),
-(710,-80,l),
-(570,60,l),
-(442,60,l),
+(582,-100,l),
+(710,-100,l),
+(550,60,l),
+(422,60,l),
 );
 },
 {
@@ -1743,10 +1750,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(740,-80,l),
-(600,60,l),
-(446,60,l),
-(586,-80,l),
+(740,-100,l),
+(580,60,l),
+(426,60,l),
+(586,-100,l),
 );
 },
 {
@@ -11688,6 +11695,19 @@ type = "italic angle";
 );
 properties = (
 {
+key = designers;
+values = (
+{
+language = dflt;
+value = "Lane Ware";
+},
+);
+},
+{
+key = designerURL;
+value = "https://h7g1.xyz";
+},
+{
 key = familyNames;
 values = (
 {
@@ -11714,6 +11734,6 @@ name = "h-2";
 },
 );
 unitsPerEm = 1000;
-versionMajor = 1;
-versionMinor = 0;
+versionMajor = 0;
+versionMinor = 1;
 }
