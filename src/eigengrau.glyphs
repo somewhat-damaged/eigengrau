@@ -4,7 +4,7 @@
 DisplayStrings = (
 "123567890
 UJoOCGS$
-Q&~
+&~
 2?",
 );
 axes = (
@@ -2098,7 +2098,7 @@ unicode = 222;
 },
 {
 glyphname = Q;
-lastChange = "2026-12-17 05:43:51 +0000";
+lastChange = "2026-12-17 05:45:15 +0000";
 layers = (
 {
 guides = (
@@ -2162,6 +2162,7 @@ width = 780;
 },
 );
 metricLeft = O;
+metricRight = O;
 unicode = 81;
 },
 {
@@ -6649,7 +6650,7 @@ unicode = 49;
 },
 {
 glyphname = two;
-lastChange = "2026-12-16 07:23:54 +0000";
+lastChange = "2026-12-17 05:46:59 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -6690,8 +6691,8 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(510,0,l),
-(510,80,l),
+(520,0,l),
+(520,80,l),
 (90,80,l),
 (90,0,l),
 );
@@ -6738,8 +6739,8 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(540,0,l),
-(540,132,l),
+(550,0,l),
+(550,132,l),
 (100,132,l),
 (100,0,l),
 );
