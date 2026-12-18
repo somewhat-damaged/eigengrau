@@ -2,7 +2,7 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-".,test:;\"'’‘“”",
+".,test:,;:;\"'’‘“”",
 );
 axes = (
 {
@@ -6939,17 +6939,16 @@ unicode = 44;
 },
 {
 glyphname = colon;
-lastChange = "2026-12-18 09:05:54 +0000";
+lastChange = "2026-12-18 09:10:16 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-pos = (5,400);
+pos = (0,400);
 ref = period;
 },
 {
-pos = (5,0);
 ref = period;
 },
 );
@@ -6973,17 +6972,17 @@ unicode = 58;
 },
 {
 glyphname = semicolon;
-lastChange = "2026-12-18 09:06:02 +0000";
+lastChange = "2026-12-18 09:10:01 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-pos = (5,0);
+pos = (10,0);
 ref = comma;
 },
 {
-pos = (5,400);
+pos = (0,400);
 ref = period;
 },
 );
