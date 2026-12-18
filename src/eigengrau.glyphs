@@ -1773,7 +1773,7 @@ unicode = 222;
 },
 {
 glyphname = Q;
-lastChange = "2026-12-18 08:53:32 +0000";
+lastChange = "2026-12-18 08:58:35 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -1789,16 +1789,6 @@ ref = qtail;
 width = 760;
 },
 {
-anchors = (
-{
-name = bottom;
-pos = (390,0);
-},
-{
-name = top;
-pos = (390,740);
-},
-);
 guides = (
 {
 angle = 90;
