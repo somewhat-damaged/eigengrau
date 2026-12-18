@@ -8521,7 +8521,7 @@ unicode = 8250;
 },
 {
 glyphname = quotedbl;
-lastChange = "2026-12-18 09:19:32 +0000";
+lastChange = "2026-12-18 09:24:11 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -8540,14 +8540,14 @@ width = 380;
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-pos = (180,0);
+pos = (200,0);
 ref = quotesingle;
 },
 {
 ref = quotesingle;
 },
 );
-width = 400;
+width = 420;
 },
 );
 metricLeft = quotesingle;
