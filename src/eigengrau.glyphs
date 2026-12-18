@@ -2,7 +2,7 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-"̀ıì/qtail OQ",
+".,test:;\"'’‘“”",
 );
 axes = (
 {
@@ -6865,7 +6865,7 @@ unicode = 32;
 },
 {
 glyphname = period;
-lastChange = "2026-12-15 09:35:14 +0000";
+lastChange = "2026-12-18 09:06:06 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -6873,14 +6873,14 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(160,0,l),
-(160,110,l),
-(50,110,l),
+(170,0,l),
+(170,120,l),
+(50,120,l),
 (50,0,l),
 );
 },
 );
-width = 210;
+width = 220;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -6902,7 +6902,7 @@ unicode = 46;
 },
 {
 glyphname = comma;
-lastChange = "2026-12-18 08:39:26 +0000";
+lastChange = "2026-12-18 09:04:40 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -6910,10 +6910,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(150,-90,l),
-(150,110,l),
-(50,110,l),
-(50,-190,l),
+(150,-80,l),
+(150,120,l),
+(50,120,l),
+(50,-180,l),
 );
 },
 );
@@ -6939,20 +6939,21 @@ unicode = 44;
 },
 {
 glyphname = colon;
-lastChange = "2026-12-15 09:35:33 +0000";
+lastChange = "2026-12-18 09:05:54 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-pos = (0,410);
+pos = (5,400);
 ref = period;
 },
 {
+pos = (5,0);
 ref = period;
 },
 );
-width = 210;
+width = 220;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -6972,20 +6973,21 @@ unicode = 58;
 },
 {
 glyphname = semicolon;
-lastChange = "2026-12-15 09:35:18 +0000";
+lastChange = "2026-12-18 09:06:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
+pos = (5,0);
 ref = comma;
 },
 {
-pos = (0,410);
+pos = (5,400);
 ref = period;
 },
 );
-width = 210;
+width = 220;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -8394,13 +8396,13 @@ unicode = 8221;
 },
 {
 glyphname = quoteleft;
-lastChange = "2026-12-16 05:08:10 +0000";
+lastChange = "2026-12-18 09:06:29 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-pos = (175,630);
+pos = (175,620);
 ref = comma;
 scale = (-1,1);
 },
