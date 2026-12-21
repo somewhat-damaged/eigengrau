@@ -1,10 +1,6 @@
 {
 .appVersion = "4108";
 .formatVersion = 4;
-DisplayStrings = (
-"¶
-\"'‘’“”",
-);
 axes = (
 {
 name = Weight;
@@ -11278,13 +11274,13 @@ unicode = 38;
 },
 {
 glyphname = paragraph;
-lastChange = "2026-12-21 16:04:18 +0000";
+lastChange = "2026-12-21 16:14:00 +0000";
 layers = (
 {
 guides = (
 {
 angle = 270;
-pos = (350,370);
+pos = (375,370);
 },
 );
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -11292,27 +11288,49 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(525,0,l),
-(525,740,l),
-(425,740,l),
-(425,0,l),
+(530,0,l),
+(530,740,l),
+(295,740,ls),
+(115,740,o),
+(50,640,o),
+(50,520,cs),
+(50,400,o),
+(115,300,o),
+(295,300,c),
+(295,0,l),
+(375,0,l),
+(375,676,l),
+(450,676,l),
+(450,0,l),
 );
 },
-{
-closed = 0;
-nodes = (
-(350,0,l),
-(350,740,l),
-(102,533,l),
-(349,362,l),
 );
-},
-);
-width = 600;
+width = 605;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(560,0,l),
+(560,740,l),
+(276,740,ls),
+(106,740,o),
+(40,640,o),
+(40,520,cs),
+(40,400,o),
+(106,300,o),
+(276,300,c),
+(276,0,l),
+(388,0,l),
+(388,676,l),
+(448,676,l),
+(448,0,l),
+);
+},
+);
+width = 620;
 },
 );
 unicode = 182;
@@ -14268,15 +14286,59 @@ unicode = 9676;
 },
 {
 glyphname = lozenge;
-lastChange = "2026-12-12 15:30:49 +0000";
+lastChange = "2026-12-21 16:19:17 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(250,0,l),
+(350,0,l),
+(550,370,l),
+(350,740,l),
+(250,740,l),
+(50,370,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(300,640,l),
+(440,370,l),
+(300,100,l),
+(160,370,l),
+);
+},
+);
 width = 600;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(240,0,l),
+(380,0,l),
+(580,370,l),
+(380,740,l),
+(240,740,l),
+(40,370,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(310,600,l),
+(426,370,l),
+(310,140,l),
+(194,370,l),
+);
+},
+);
+width = 620;
 },
 );
 unicode = 9674;
@@ -14883,7 +14945,7 @@ unicode = 807;
 },
 {
 glyphname = slashlongcomb;
-lastChange = "2026-12-18 15:25:26 +0000";
+lastChange = "2026-12-21 16:20:33 +0000";
 layers = (
 {
 anchors = (
@@ -14939,7 +15001,7 @@ unicode = 824;
 {
 category = Mark;
 glyphname = slashcomb;
-lastChange = "2026-12-18 15:28:01 +0000";
+lastChange = "2026-12-21 16:20:33 +0000";
 layers = (
 {
 anchors = (
@@ -15038,7 +15100,7 @@ unicode = 96;
 },
 {
 glyphname = qtail;
-lastChange = "2026-12-18 12:31:57 +0000";
+lastChange = "2026-12-21 16:20:33 +0000";
 layers = (
 {
 anchors = (
@@ -15094,7 +15156,7 @@ width = 300;
 },
 {
 glyphname = zeroslash;
-lastChange = "2026-12-21 15:39:26 +0000";
+lastChange = "2026-12-21 16:20:33 +0000";
 layers = (
 {
 anchors = (
