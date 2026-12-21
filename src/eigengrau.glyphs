@@ -3,7 +3,7 @@
 .formatVersion = 4;
 DisplayStrings = (
 "1234567890
-‘’“”?
+,‘’'\"“”?
 ",
 );
 axes = (
@@ -10681,16 +10681,16 @@ unicode = 8222;
 },
 {
 glyphname = quotedblleft;
-lastChange = "2026-12-18 16:18:02 +0000";
+lastChange = "2026-12-21 10:46:32 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-pos = (180,0);
 ref = quoteleft;
 },
 {
+pos = (180,0);
 ref = quoteleft;
 },
 );
@@ -10703,11 +10703,11 @@ shapes = (
 ref = quoteleft;
 },
 {
-pos = (192,0);
+pos = (200,0);
 ref = quoteleft;
 },
 );
-width = 452;
+width = 460;
 },
 );
 metricLeft = quotesingle;
@@ -10716,7 +10716,7 @@ unicode = 8220;
 },
 {
 glyphname = quotedblright;
-lastChange = "2026-12-21 03:11:58 +0000";
+lastChange = "2026-12-21 10:48:28 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -10733,12 +10733,12 @@ width = 430;
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-pos = (452,0);
+angle = 180;
+pos = (460,1140);
 ref = quotedblleft;
-scale = (-1,1);
 },
 );
-width = 452;
+width = 460;
 },
 );
 metricLeft = quotesingle;
@@ -10747,7 +10747,7 @@ unicode = 8221;
 },
 {
 glyphname = quoteleft;
-lastChange = "2026-12-21 03:11:32 +0000";
+lastChange = "2026-12-21 10:43:06 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -10764,9 +10764,9 @@ width = 250;
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-pos = (260,586);
+angle = 180;
+pos = (260,554);
 ref = comma;
-scale = (-1,1);
 },
 );
 width = 260;
@@ -10778,7 +10778,7 @@ unicode = 8216;
 },
 {
 glyphname = quoteright;
-lastChange = "2026-12-21 03:11:52 +0000";
+lastChange = "2026-12-21 10:43:10 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -10795,9 +10795,9 @@ width = 250;
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-pos = (260,0);
+angle = 180;
+pos = (260,1140);
 ref = quoteleft;
-scale = (-1,1);
 },
 );
 width = 260;
@@ -10869,7 +10869,7 @@ unicode = 8250;
 },
 {
 glyphname = quotedbl;
-lastChange = "2026-12-18 16:17:59 +0000";
+lastChange = "2026-12-21 10:48:17 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -10888,10 +10888,10 @@ width = 430;
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-pos = (200,0);
 ref = quotesingle;
 },
 {
+pos = (200,0);
 ref = quotesingle;
 },
 );
