@@ -18,6 +18,7 @@ macintoshk
 Universe
 kafkaesque
 strikethrough
+nerve
 
 ",
 );
@@ -3751,7 +3752,8 @@ unicode = 90;
 },
 {
 glyphname = a;
-lastChange = "2026-12-21 17:09:36 +0000";
+kernRight = n;
+lastChange = "2026-12-22 03:35:44 +0000";
 layers = (
 {
 anchors = (
@@ -7347,7 +7349,7 @@ unicode = 249;
 glyphname = v;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-21 16:41:35 +0000";
+lastChange = "2026-12-22 03:37:20 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15406,6 +15408,7 @@ kerningLTR = {
 "036C29F7-6A10-4D92-A70E-E7DCE4719B0A" = {
 "@MMK_L_n" = {
 "@MMK_R_t" = -5;
+"@MMK_R_v" = -10;
 };
 "@MMK_L_o" = {
 "@MMK_R_t" = -5;
@@ -15417,7 +15420,7 @@ x = -10;
 };
 "@MMK_L_r" = {
 "@MMK_R_o" = -20;
-"@MMK_R_v" = -20;
+"@MMK_R_v" = 0;
 a = -10;
 i = 0;
 };
