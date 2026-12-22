@@ -19,6 +19,7 @@ Universe
 kafkaesque
 strikethrough
 nerve
+eigengrau
 
 ",
 );
@@ -3753,7 +3754,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-22 03:35:44 +0000";
+lastChange = "2026-12-22 06:48:34 +0000";
 layers = (
 {
 anchors = (
@@ -15452,6 +15453,9 @@ z = {
 };
 };
 "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB" = {
+"@MMK_L_r" = {
+a = -10;
+};
 o = {
 n = 0;
 };
