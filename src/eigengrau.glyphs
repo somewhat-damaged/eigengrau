@@ -3,6 +3,7 @@
 .formatVersion = 4;
 DisplayStrings = (
 "zugzwang
+sugswang
 lzlsl
 providence
 inexorab/l.001 e
@@ -1370,7 +1371,7 @@ unicode = 72;
 },
 {
 glyphname = I;
-lastChange = "2026-12-22 18:25:28 +0000";
+lastChange = "2026-12-22 18:33:07 +0000";
 layers = (
 {
 anchors = (
@@ -5746,7 +5747,7 @@ unicode = 107;
 },
 {
 glyphname = l;
-lastChange = "2026-12-22 18:25:25 +0000";
+lastChange = "2026-12-22 18:33:05 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7411,7 +7412,7 @@ unicode = 118;
 glyphname = w;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-22 18:18:31 +0000";
+lastChange = "2026-12-22 18:34:28 +0000";
 layers = (
 {
 anchors = (
@@ -7891,7 +7892,7 @@ unicode = 7923;
 },
 {
 glyphname = z;
-lastChange = "2026-12-22 18:28:51 +0000";
+lastChange = "2026-12-22 18:33:54 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7899,20 +7900,20 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(450,0,l),
-(450,80,l),
-(160,80,l),
-(440,440,l),
-(440,520,l),
-(50,520,l),
-(50,440,l),
-(320,440,l),
-(40,80,l),
-(40,0,l),
+(460,0,l),
+(460,80,l),
+(170,80,l),
+(450,440,l),
+(450,520,l),
+(60,520,l),
+(60,440,l),
+(330,440,l),
+(50,80,l),
+(50,0,l),
 );
 },
 );
-width = 500;
+width = 520;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -15474,6 +15475,9 @@ L = 0;
 Y = {
 "@MMK_R_o" = -100;
 };
+g = {
+z = 0;
+};
 i = {
 "@MMK_R_t" = 0;
 };
@@ -15487,7 +15491,7 @@ s = {
 };
 z = {
 "@MMK_R_o" = -10;
-"@MMK_R_v" = -15;
+"@MMK_R_v" = -10;
 };
 };
 "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB" = {
