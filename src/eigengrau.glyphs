@@ -3,6 +3,7 @@
 .formatVersion = 4;
 DisplayStrings = (
 "zugzwang
+lBl
 fetishism
 photographics
 brutility,
@@ -26,6 +27,8 @@ dorotea
 crimson
 julius
 providence
+steam
+esteemed
 
 ",
 );
@@ -4720,7 +4723,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-23 05:31:44 +0000";
+lastChange = "2026-12-23 06:11:35 +0000";
 layers = (
 {
 anchors = (
@@ -7098,7 +7101,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-23 05:11:28 +0000";
+lastChange = "2026-12-23 06:10:22 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15487,7 +15490,7 @@ o = {
 n = 0;
 };
 s = {
-"@MMK_R_t" = 0;
+"@MMK_R_t" = -5;
 "@MMK_R_v" = -5;
 };
 z = {
