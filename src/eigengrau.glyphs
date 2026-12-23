@@ -6863,7 +6863,7 @@ unicode = 114;
 },
 {
 glyphname = s;
-lastChange = "2026-12-23 10:28:10 +0000";
+lastChange = "2026-12-23 10:30:27 +0000";
 layers = (
 {
 guides = (
@@ -15456,7 +15456,7 @@ z = -10;
 "@MMK_R_v" = 0;
 a = -20;
 i = 0;
-s = -5;
+s = 0;
 };
 "@MMK_L_v" = {
 "@MMK_R_o" = -20;
