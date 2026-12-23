@@ -30,6 +30,9 @@ providence
 steam
 esteemed
 horrors
+fossil
+
+fizzy 
 ",
 );
 axes = (
@@ -6863,7 +6866,7 @@ unicode = 114;
 },
 {
 glyphname = s;
-lastChange = "2026-12-23 10:30:27 +0000";
+lastChange = "2026-12-23 14:27:41 +0000";
 layers = (
 {
 guides = (
@@ -7894,7 +7897,7 @@ unicode = 7923;
 },
 {
 glyphname = z;
-lastChange = "2026-12-23 03:44:15 +0000";
+lastChange = "2026-12-23 14:30:56 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15488,6 +15491,9 @@ z = 0;
 i = {
 "@MMK_R_t" = 0;
 };
+l = {
+s = 0;
+};
 o = {
 "@MMK_R_v" = -20;
 n = 0;
@@ -15496,10 +15502,12 @@ s = {
 "@MMK_R_t" = -10;
 "@MMK_R_v" = -10;
 a = 0;
+s = -10;
 };
 z = {
 "@MMK_R_o" = -10;
 "@MMK_R_v" = 0;
+z = 0;
 };
 };
 "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB" = {
