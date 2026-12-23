@@ -31,7 +31,7 @@ steam
 esteemed
 horrors
 fossil
-
+fars 
 fizzy 
 ",
 );
@@ -6866,7 +6866,7 @@ unicode = 114;
 },
 {
 glyphname = s;
-lastChange = "2026-12-23 18:14:00 +0000";
+lastChange = "2026-12-23 18:39:41 +0000";
 layers = (
 {
 guides = (
@@ -7104,7 +7104,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-23 13:20:40 +0000";
+lastChange = "2026-12-23 18:38:54 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15459,7 +15459,7 @@ z = -10;
 "@MMK_R_v" = 0;
 a = -20;
 i = 0;
-s = 0;
+s = -10;
 };
 "@MMK_L_v" = {
 "@MMK_R_o" = -20;
