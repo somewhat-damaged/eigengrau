@@ -25,17 +25,11 @@ verstappen
 antonelli
 dorotea
 crimson
-julius
+julius dean
 providence
 steam
 esteemed
-runners
-runnero
-navsat
-asval
-avsal
-sven
-volume
+horrors
 ",
 );
 axes = (
@@ -6087,7 +6081,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-23 05:02:16 +0000";
+lastChange = "2026-12-23 10:26:51 +0000";
 layers = (
 {
 anchors = (
@@ -6869,7 +6863,7 @@ unicode = 114;
 },
 {
 glyphname = s;
-lastChange = "2026-12-23 09:52:26 +0000";
+lastChange = "2026-12-23 10:28:10 +0000";
 layers = (
 {
 guides = (
@@ -15457,12 +15451,12 @@ x = -10;
 z = -10;
 };
 "@MMK_L_r" = {
-"@MMK_R_o" = -10;
+"@MMK_R_o" = -20;
 "@MMK_R_period" = -60;
 "@MMK_R_v" = 0;
 a = -20;
 i = 0;
-s = 0;
+s = -5;
 };
 "@MMK_L_v" = {
 "@MMK_R_o" = -20;
