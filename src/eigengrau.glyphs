@@ -29,7 +29,13 @@ julius
 providence
 steam
 esteemed
-
+runners
+runnero
+navsat
+asval
+avsal
+sven
+volume
 ",
 );
 axes = (
@@ -3767,7 +3773,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-23 05:13:55 +0000";
+lastChange = "2026-12-23 09:51:01 +0000";
 layers = (
 {
 anchors = (
@@ -6863,7 +6869,7 @@ unicode = 114;
 },
 {
 glyphname = s;
-lastChange = "2026-12-23 03:46:22 +0000";
+lastChange = "2026-12-23 09:52:26 +0000";
 layers = (
 {
 guides = (
@@ -7369,7 +7375,7 @@ unicode = 249;
 glyphname = v;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-23 05:29:31 +0000";
+lastChange = "2026-12-23 09:53:29 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15436,6 +15442,8 @@ E = 10;
 "@MMK_R_t" = -5;
 "@MMK_R_v" = -10;
 b = 0;
+l = 0;
+s = 0;
 };
 "@MMK_L_o" = {
 "@MMK_R_period" = -20;
@@ -15454,13 +15462,14 @@ z = -10;
 "@MMK_R_v" = 0;
 a = -20;
 i = 0;
+s = 0;
 };
 "@MMK_L_v" = {
 "@MMK_R_o" = -20;
 "@MMK_R_period" = -80;
 "@MMK_R_t" = -5;
 a = -30;
-s = -5;
+s = -10;
 };
 "@MMK_L_x" = {
 "@MMK_R_o" = -10;
@@ -15491,7 +15500,8 @@ n = 0;
 };
 s = {
 "@MMK_R_t" = -5;
-"@MMK_R_v" = -5;
+"@MMK_R_v" = -10;
+a = 0;
 };
 z = {
 "@MMK_R_o" = -10;
