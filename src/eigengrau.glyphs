@@ -3,6 +3,7 @@
 .formatVersion = 4;
 DisplayStrings = (
 "zugzwang
+fetishism
 photographics
 brutility,
 resentimentality.
@@ -4719,7 +4720,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-23 05:11:53 +0000";
+lastChange = "2026-12-23 05:31:44 +0000";
 layers = (
 {
 anchors = (
@@ -15445,7 +15446,7 @@ x = -10;
 z = -10;
 };
 "@MMK_L_r" = {
-"@MMK_R_o" = -20;
+"@MMK_R_o" = -10;
 "@MMK_R_period" = -60;
 "@MMK_R_v" = 0;
 a = -20;
