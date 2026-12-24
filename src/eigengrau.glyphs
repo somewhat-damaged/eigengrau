@@ -20,7 +20,8 @@ inexorable
 isizi
 cars
 uzumaki
-fizzy",
+impososible
+",
 );
 axes = (
 {
@@ -6070,7 +6071,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-24 06:12:06 +0000";
+lastChange = "2026-12-24 06:16:56 +0000";
 layers = (
 {
 anchors = (
@@ -15490,7 +15491,7 @@ o = {
 n = 0;
 };
 s = {
-"@MMK_R_o" = -1;
+"@MMK_R_o" = 0;
 "@MMK_R_t" = -5;
 "@MMK_R_v" = -10;
 a = 0;
