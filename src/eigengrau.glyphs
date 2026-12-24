@@ -28,8 +28,9 @@ crimson
 julius dean
 providence
 steam
-esteemed
-horrors
+stainless steel
+stratosphere
+stsripped-down
 fossil
 fars 
 fizzy 
@@ -6866,7 +6867,7 @@ unicode = 114;
 },
 {
 glyphname = s;
-lastChange = "2026-12-23 18:39:41 +0000";
+lastChange = "2026-12-24 04:04:21 +0000";
 layers = (
 {
 guides = (
@@ -7104,7 +7105,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-23 18:38:54 +0000";
+lastChange = "2026-12-24 04:07:32 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15503,7 +15504,7 @@ s = {
 "@MMK_R_t" = -10;
 "@MMK_R_v" = -10;
 a = 0;
-s = -10;
+s = -5;
 };
 z = {
 "@MMK_R_o" = -10;
