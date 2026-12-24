@@ -7396,7 +7396,7 @@ unicode = 118;
 glyphname = w;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-24 05:25:56 +0000";
+lastChange = "2026-12-24 05:28:32 +0000";
 layers = (
 {
 anchors = (
@@ -15488,7 +15488,7 @@ z = 0;
 };
 z = {
 "@MMK_R_o" = -10;
-"@MMK_R_v" = -5;
+"@MMK_R_v" = -10;
 z = 0;
 };
 };
