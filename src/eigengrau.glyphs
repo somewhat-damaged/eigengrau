@@ -3,38 +3,14 @@
 .formatVersion = 4;
 DisplayStrings = (
 "zugzwang
-lBl
-fetishism
 photographics
 brutility,
 resentimentality.
 eigengrau*
-cayce pollard
-armitage
-verity jane
-molly millions
-sally shades
-wintermute
-lady 3-jane
-hubertus bigend
-parkaboy
-hollis henry
-milgrim
-tyler durden
-verstappen
-antonelli
-dorotea
-crimson
-julius dean
-providence
-steam
-stainless steel
-stratosphere
-stsripped-down
-fossil
-fars 
-fizzy 
-",
+impossible 
+caret
+fetishism
+eszett",
 );
 axes = (
 {
@@ -4727,7 +4703,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-23 18:42:30 +0000";
+lastChange = "2026-12-24 04:20:58 +0000";
 layers = (
 {
 anchors = (
@@ -7418,7 +7394,7 @@ unicode = 118;
 glyphname = w;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-23 05:24:51 +0000";
+lastChange = "2026-12-24 05:04:07 +0000";
 layers = (
 {
 anchors = (
@@ -15508,7 +15484,7 @@ s = -5;
 };
 z = {
 "@MMK_R_o" = -10;
-"@MMK_R_v" = 0;
+"@MMK_R_v" = -10;
 z = 0;
 };
 };
