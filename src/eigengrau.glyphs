@@ -29,7 +29,8 @@ uzumaki
 assembly
 A$sszZaeæÆ2
 LAVISH
-WAVE",
+WAVE
+;,‘test’“”",
 );
 axes = (
 {
@@ -9355,7 +9356,7 @@ unicode = 46;
 {
 glyphname = comma;
 kernLeft = period;
-lastChange = "2026-12-22 16:37:38 +0000";
+lastChange = "2026-12-25 13:14:41 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -9363,7 +9364,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(175,-80,l),
+(175,-100,l),
 (175,120,l),
 (75,120,l),
 (75,-180,l),
@@ -10874,14 +10875,19 @@ unicode = 8220;
 },
 {
 glyphname = quotedblright;
-lastChange = "2026-12-21 10:48:28 +0000";
+lastChange = "2026-12-25 13:18:30 +0000";
 layers = (
 {
+guides = (
+{
+pos = (552,780);
+},
+);
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
 angle = 180;
-pos = (430,1180);
+pos = (430,1260);
 ref = quotedblleft;
 },
 );
@@ -10936,19 +10942,19 @@ unicode = 8216;
 },
 {
 glyphname = quoteright;
-lastChange = "2026-12-21 16:07:27 +0000";
+lastChange = "2026-12-25 13:18:07 +0000";
 layers = (
 {
 guides = (
 {
-pos = (125,680);
+pos = (125,780);
 },
 );
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
 angle = 180;
-pos = (250,1160);
+pos = (250,1260);
 ref = quoteleft;
 },
 );
