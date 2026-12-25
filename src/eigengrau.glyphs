@@ -40,6 +40,7 @@ Worry
 AWPer hand
 EF
 Yorick
+,;`'‘test’“”
 ",
 );
 axes = (
@@ -9365,7 +9366,7 @@ unicode = 46;
 {
 glyphname = comma;
 kernLeft = period;
-lastChange = "2026-12-25 13:14:41 +0000";
+lastChange = "2026-12-25 16:06:44 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -9388,7 +9389,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(200,-46,l),
+(200,-74,l),
 (200,154,l),
 (60,154,l),
 (60,-186,l),
@@ -9437,7 +9438,7 @@ unicode = 58;
 },
 {
 glyphname = semicolon;
-lastChange = "2026-12-19 01:39:51 +0000";
+lastChange = "2026-12-25 16:09:46 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -10855,7 +10856,7 @@ unicode = 8222;
 },
 {
 glyphname = quotedblleft;
-lastChange = "2026-12-21 10:46:32 +0000";
+lastChange = "2026-12-25 16:13:40 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -10890,7 +10891,7 @@ unicode = 8220;
 },
 {
 glyphname = quotedblright;
-lastChange = "2026-12-25 13:18:30 +0000";
+lastChange = "2026-12-25 16:13:47 +0000";
 layers = (
 {
 guides = (
@@ -10909,11 +10910,16 @@ ref = quotedblleft;
 width = 430;
 },
 {
+guides = (
+{
+pos = (130,780);
+},
+);
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
 angle = 180;
-pos = (460,1140);
+pos = (460,1220);
 ref = quotedblleft;
 },
 );
@@ -10957,7 +10963,7 @@ unicode = 8216;
 },
 {
 glyphname = quoteright;
-lastChange = "2026-12-25 13:18:07 +0000";
+lastChange = "2026-12-25 16:12:14 +0000";
 layers = (
 {
 guides = (
@@ -10978,14 +10984,14 @@ width = 250;
 {
 guides = (
 {
-pos = (130,640);
+pos = (130,780);
 },
 );
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
 angle = 180;
-pos = (260,1080);
+pos = (260,1220);
 ref = quoteleft;
 },
 );
@@ -11093,7 +11099,7 @@ unicode = 34;
 },
 {
 glyphname = quotesingle;
-lastChange = "2026-12-21 16:07:02 +0000";
+lastChange = "2026-12-25 16:10:49 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
