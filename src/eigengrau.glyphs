@@ -11,8 +11,6 @@ noono
 non
 nolan
 @gbdpq
-impossible 
-impozzible
 ozone
 caret
 fetishism
@@ -38,15 +36,11 @@ Torque
 Yak
 Worry
 AWPer hand
-EF
-Yorick
-Helvetica
+helwetica
 helvetica
-Type
-Providence
-VWP
-AYWVP
-
+fetishism
+fitness
+freckles
 
 
 
@@ -1338,7 +1332,7 @@ unicode = 71;
 },
 {
 glyphname = H;
-lastChange = "2026-12-13 07:55:12 +0000";
+lastChange = "2026-12-26 02:42:33 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3221,7 +3215,7 @@ unicode = 217;
 glyphname = V;
 kernLeft = V;
 kernRight = V;
-lastChange = "2026-12-25 17:11:28 +0000";
+lastChange = "2026-12-26 02:42:00 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3229,17 +3223,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(400,0,l),
-(670,740,l),
-(560,740,l),
-(350,120,l),
-(140,740,l),
-(30,740,l),
-(300,0,l),
+(395,0,l),
+(665,740,l),
+(555,740,l),
+(345,120,l),
+(135,740,l),
+(25,740,l),
+(295,0,l),
 );
 },
 );
-width = 700;
+width = 690;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -3268,17 +3262,17 @@ unicode = 86;
 glyphname = W;
 kernLeft = V;
 kernRight = V;
-lastChange = "2026-12-25 17:11:54 +0000";
+lastChange = "2026-12-26 02:42:01 +0000";
 layers = (
 {
 anchors = (
 {
 name = bottom;
-pos = (550,0);
+pos = (545,0);
 },
 {
 name = top;
-pos = (550,740);
+pos = (545,740);
 },
 );
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3286,23 +3280,23 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(840,0,l),
-(1070,740,l),
-(960,740,l),
-(790,120,l),
-(600,740,l),
-(500,740,l),
-(310,120,l),
-(140,740,l),
-(30,740,l),
-(260,0,l),
-(360,0,l),
-(550,620,l),
-(740,0,l),
+(835,0,l),
+(1065,740,l),
+(955,740,l),
+(785,120,l),
+(595,740,l),
+(495,740,l),
+(305,120,l),
+(135,740,l),
+(25,740,l),
+(255,0,l),
+(355,0,l),
+(545,620,l),
+(735,0,l),
 );
 },
 );
-width = 1100;
+width = 1090;
 },
 {
 anchors = (
@@ -3345,7 +3339,7 @@ unicode = 87;
 },
 {
 glyphname = Wacute;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3354,11 +3348,11 @@ shapes = (
 ref = W;
 },
 {
-pos = (400,220);
+pos = (395,220);
 ref = acutecomb;
 },
 );
-width = 1100;
+width = 1090;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -3378,7 +3372,7 @@ unicode = 7810;
 },
 {
 glyphname = Wcircumflex;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3387,11 +3381,11 @@ shapes = (
 ref = W;
 },
 {
-pos = (400,220);
+pos = (395,220);
 ref = circumflexcomb;
 },
 );
-width = 1100;
+width = 1090;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -3411,7 +3405,7 @@ unicode = 372;
 },
 {
 glyphname = Wdieresis;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3420,11 +3414,11 @@ shapes = (
 ref = W;
 },
 {
-pos = (400,220);
+pos = (395,220);
 ref = dieresiscomb;
 },
 );
-width = 1100;
+width = 1090;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -3444,7 +3438,7 @@ unicode = 7812;
 },
 {
 glyphname = Wgrave;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -3453,11 +3447,11 @@ shapes = (
 ref = W;
 },
 {
-pos = (400,220);
+pos = (395,220);
 ref = gravecomb;
 },
 );
-width = 1100;
+width = 1090;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -3791,7 +3785,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-25 15:56:31 +0000";
+lastChange = "2026-12-26 02:42:38 +0000";
 layers = (
 {
 anchors = (
@@ -4747,7 +4741,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-25 16:30:45 +0000";
+lastChange = "2026-12-26 03:15:05 +0000";
 layers = (
 {
 anchors = (
@@ -5022,10 +5016,41 @@ unicode = 232;
 glyphname = f;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-23 05:02:58 +0000";
+lastChange = "2026-12-26 03:06:08 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(185,740,o),
+(125,720,o),
+(125,580,cs),
+(125,520,l),
+(25,520,l),
+(25,440,l),
+(125,440,l),
+(125,0,l),
+(225,0,l),
+(225,440,l),
+(345,440,l),
+(345,520,l),
+(225,520,l),
+(225,580,ls),
+(225,650,o),
+(255,660,o),
+(325,660,cs),
+(345,660,l),
+(345,740,l),
+(325,740,ls),
+);
+},
+);
+width = 375;
+},
+{
+layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
 closed = 1;
@@ -5035,56 +5060,25 @@ nodes = (
 (120,580,cs),
 (120,520,l),
 (20,520,l),
-(20,440,l),
-(120,440,l),
+(20,408,l),
+(120,408,l),
 (120,0,l),
-(220,0,l),
-(220,440,l),
-(340,440,l),
-(340,520,l),
-(220,520,l),
-(220,580,ls),
-(220,650,o),
-(250,660,o),
-(320,660,cs),
-(340,660,l),
-(340,740,l),
-(320,740,ls),
+(260,0,l),
+(260,408,l),
+(380,408,l),
+(380,520,l),
+(260,520,l),
+(260,580,ls),
+(260,618,o),
+(290,628,o),
+(340,628,cs),
+(380,628,l),
+(380,740,l),
+(340,740,ls),
 );
 },
 );
-width = 370;
-},
-{
-layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
-shapes = (
-{
-closed = 1;
-nodes = (
-(170,740,o),
-(110,720,o),
-(110,580,cs),
-(110,520,l),
-(10,520,l),
-(10,408,l),
-(110,408,l),
-(110,0,l),
-(250,0,l),
-(250,408,l),
-(370,408,l),
-(370,520,l),
-(250,520,l),
-(250,580,ls),
-(250,618,o),
-(280,628,o),
-(330,628,cs),
-(370,628,l),
-(370,740,l),
-(330,740,ls),
-);
-},
-);
-width = 390;
+width = 405;
 },
 );
 metricLeft = t;
@@ -5330,7 +5324,7 @@ unicode = 104;
 },
 {
 glyphname = i;
-lastChange = "2026-12-25 14:34:44 +0000";
+lastChange = "2026-12-26 03:01:07 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7124,7 +7118,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-24 05:58:38 +0000";
+lastChange = "2026-12-26 03:15:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7132,30 +7126,30 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(340,0,l),
-(340,80,l),
-(320,80,ls),
-(250,80,o),
-(220,90,o),
-(220,160,cs),
-(220,440,l),
-(340,440,l),
-(340,520,l),
-(220,520,l),
-(220,680,l),
-(120,680,l),
-(120,520,l),
-(20,520,l),
-(20,440,l),
-(120,440,l),
-(120,160,ls),
-(120,20,o),
-(180,0,o),
-(320,0,cs),
+(345,0,l),
+(345,80,l),
+(325,80,ls),
+(255,80,o),
+(225,90,o),
+(225,160,cs),
+(225,440,l),
+(345,440,l),
+(345,520,l),
+(225,520,l),
+(225,680,l),
+(125,680,l),
+(125,520,l),
+(25,520,l),
+(25,440,l),
+(125,440,l),
+(125,160,ls),
+(125,20,o),
+(185,0,o),
+(325,0,cs),
 );
 },
 );
-width = 390;
+width = 395;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7163,30 +7157,30 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(370,0,l),
-(370,112,l),
-(330,112,ls),
-(280,112,o),
-(250,122,o),
-(250,160,cs),
-(250,408,l),
-(370,408,l),
-(370,520,l),
-(250,520,l),
-(250,680,l),
-(110,680,l),
-(110,520,l),
-(10,520,l),
-(10,408,l),
-(110,408,l),
-(110,160,ls),
-(110,20,o),
-(170,0,o),
-(330,0,cs),
+(380,0,l),
+(380,112,l),
+(340,112,ls),
+(290,112,o),
+(260,122,o),
+(260,160,cs),
+(260,408,l),
+(380,408,l),
+(380,520,l),
+(260,520,l),
+(260,680,l),
+(120,680,l),
+(120,520,l),
+(20,520,l),
+(20,408,l),
+(120,408,l),
+(120,160,ls),
+(120,20,o),
+(180,0,o),
+(340,0,cs),
 );
 },
 );
-width = 410;
+width = 420;
 },
 );
 unicode = 116;
@@ -7392,7 +7386,7 @@ unicode = 249;
 glyphname = v;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-25 16:31:57 +0000";
+lastChange = "2026-12-26 03:10:07 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7400,17 +7394,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(320,0,l),
-(510,520,l),
-(400,520,l),
-(270,100,l),
-(140,520,l),
-(30,520,l),
-(220,0,l),
+(315,0,l),
+(505,520,l),
+(395,520,l),
+(265,100,l),
+(135,520,l),
+(25,520,l),
+(215,0,l),
 );
 },
 );
-width = 540;
+width = 530;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7437,23 +7431,23 @@ unicode = 118;
 glyphname = w;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-25 16:37:47 +0000";
+lastChange = "2026-12-26 03:13:40 +0000";
 layers = (
 {
 anchors = (
 {
 name = bottom;
-pos = (390,0);
+pos = (395,0);
 },
 {
 name = top;
-pos = (390,520);
+pos = (395,520);
 },
 );
 guides = (
 {
 angle = -73.9092;
-pos = (205,260);
+pos = (210,260);
 },
 );
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7461,33 +7455,33 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(600,0,l),
-(750,520,l),
-(640,520,l),
-(550,100,l),
-(440,520,l),
-(340,520,l),
-(230,100,l),
-(140,520,l),
-(30,520,l),
-(180,0,l),
-(280,0,l),
-(390,410,l),
-(500,0,l),
+(605,0,l),
+(755,520,l),
+(645,520,l),
+(555,100,l),
+(445,520,l),
+(345,520,l),
+(235,100,l),
+(145,520,l),
+(35,520,l),
+(185,0,l),
+(285,0,l),
+(395,410,l),
+(505,0,l),
 );
 },
 );
-width = 780;
+width = 790;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (400,0);
+pos = (410,0);
 },
 {
 name = top;
-pos = (400,520);
+pos = (410,520);
 },
 );
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7495,32 +7489,30 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(630,0,l),
-(780,520,l),
-(626,520,l),
-(560,140,l),
-(470,520,l),
-(330,520,l),
-(240,140,l),
-(174,520,l),
-(20,520,l),
-(170,0,l),
-(310,0,l),
-(400,380,l),
-(490,0,l),
+(640,0,l),
+(790,520,l),
+(636,520,l),
+(570,140,l),
+(480,520,l),
+(340,520,l),
+(250,140,l),
+(184,520,l),
+(30,520,l),
+(180,0,l),
+(320,0,l),
+(410,380,l),
+(500,0,l),
 );
 },
 );
-width = 800;
+width = 820;
 },
 );
-metricLeft = v;
-metricRight = v;
 unicode = 119;
 },
 {
 glyphname = wacute;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 03:13:49 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7529,11 +7521,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (240,0);
+pos = (245,0);
 ref = acutecomb;
 },
 );
-width = 780;
+width = 790;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7542,18 +7534,18 @@ shapes = (
 ref = w;
 },
 {
-pos = (249,0);
+pos = (259,0);
 ref = acutecomb;
 },
 );
-width = 800;
+width = 820;
 },
 );
 unicode = 7811;
 },
 {
 glyphname = wcircumflex;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 03:13:49 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7562,11 +7554,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (240,0);
+pos = (245,0);
 ref = circumflexcomb;
 },
 );
-width = 780;
+width = 790;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7575,18 +7567,18 @@ shapes = (
 ref = w;
 },
 {
-pos = (250,0);
+pos = (260,0);
 ref = circumflexcomb;
 },
 );
-width = 800;
+width = 820;
 },
 );
 unicode = 373;
 },
 {
 glyphname = wdieresis;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 03:13:49 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7595,11 +7587,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (240,0);
+pos = (245,0);
 ref = dieresiscomb;
 },
 );
-width = 780;
+width = 790;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7608,18 +7600,18 @@ shapes = (
 ref = w;
 },
 {
-pos = (250,0);
+pos = (260,0);
 ref = dieresiscomb;
 },
 );
-width = 800;
+width = 820;
 },
 );
 unicode = 7813;
 },
 {
 glyphname = wgrave;
-lastChange = "2026-12-25 16:38:50 +0000";
+lastChange = "2026-12-26 03:13:49 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7628,11 +7620,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (240,0);
+pos = (245,0);
 ref = gravecomb;
 },
 );
-width = 780;
+width = 790;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7641,11 +7633,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (250,0);
+pos = (260,0);
 ref = gravecomb;
 },
 );
-width = 800;
+width = 820;
 },
 );
 unicode = 7809;
@@ -7708,23 +7700,23 @@ unicode = 120;
 glyphname = y;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-25 16:34:24 +0000";
+lastChange = "2026-12-26 03:10:11 +0000";
 layers = (
 {
 anchors = (
 {
 name = bottom;
-pos = (405,0);
+pos = (400,0);
 },
 {
 name = top;
-pos = (270,520);
+pos = (265,520);
 },
 );
 guides = (
 {
 angle = 69.9285;
-pos = (415,260);
+pos = (410,260);
 },
 );
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7732,18 +7724,18 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(147,-200,l),
-(247,-200,l),
-(510,520,l),
-(400,520,l),
-(270,100,l),
-(140,520,l),
-(30,520,l),
-(220,0,l),
+(142,-200,l),
+(242,-200,l),
+(505,520,l),
+(395,520,l),
+(265,100,l),
+(135,520,l),
+(25,520,l),
+(215,0,l),
 );
 },
 );
-width = 540;
+width = 530;
 },
 {
 anchors = (
@@ -7787,7 +7779,7 @@ unicode = 121;
 },
 {
 glyphname = yacute;
-lastChange = "2026-12-18 15:01:43 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7796,11 +7788,11 @@ shapes = (
 ref = y;
 },
 {
-pos = (120,0);
+pos = (115,0);
 ref = acutecomb;
 },
 );
-width = 540;
+width = 530;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7820,7 +7812,7 @@ unicode = 253;
 },
 {
 glyphname = ycircumflex;
-lastChange = "2026-12-18 15:01:43 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7829,11 +7821,11 @@ shapes = (
 ref = y;
 },
 {
-pos = (120,0);
+pos = (115,0);
 ref = circumflexcomb;
 },
 );
-width = 540;
+width = 530;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7853,7 +7845,7 @@ unicode = 375;
 },
 {
 glyphname = ydieresis;
-lastChange = "2026-12-18 15:01:43 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7862,11 +7854,11 @@ shapes = (
 ref = y;
 },
 {
-pos = (120,0);
+pos = (115,0);
 ref = dieresiscomb;
 },
 );
-width = 540;
+width = 530;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -7886,7 +7878,7 @@ unicode = 255;
 },
 {
 glyphname = ygrave;
-lastChange = "2026-12-18 15:01:43 +0000";
+lastChange = "2026-12-26 02:42:02 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7895,11 +7887,11 @@ shapes = (
 ref = y;
 },
 {
-pos = (120,0);
+pos = (115,0);
 ref = gravecomb;
 },
 );
-width = 540;
+width = 530;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -15383,8 +15375,8 @@ s = 0;
 };
 "@MMK_L_o" = {
 "@MMK_R_period" = -20;
-"@MMK_R_t" = -10;
-"@MMK_R_v" = -20;
+"@MMK_R_t" = -15;
+"@MMK_R_v" = -10;
 Y = -100;
 a = 0;
 k = 0;
@@ -15394,7 +15386,7 @@ x = -10;
 z = 0;
 };
 "@MMK_L_r" = {
-"@MMK_R_o" = -20;
+"@MMK_R_o" = -15;
 "@MMK_R_period" = -60;
 "@MMK_R_v" = 0;
 a = -20;
@@ -15454,6 +15446,7 @@ k = {
 "@MMK_R_o" = -20;
 };
 l = {
+"@MMK_R_v" = 0;
 s = 0;
 z = 0;
 };
@@ -15477,6 +15470,7 @@ z = 0;
 };
 "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB" = {
 "@MMK_L_o" = {
+"@MMK_R_t" = 0;
 "@MMK_R_v" = 0;
 };
 "@MMK_L_r" = {
