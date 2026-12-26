@@ -16,7 +16,7 @@ ozone
 ozark
 xanax
 inexorable
-axiom
+axa
 manx
 fixing
 ozark
@@ -3766,7 +3766,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-26 16:00:48 +0000";
+lastChange = "2026-12-26 16:04:06 +0000";
 layers = (
 {
 anchors = (
@@ -7627,7 +7627,7 @@ unicode = 7809;
 {
 glyphname = x;
 kernRight = x;
-lastChange = "2026-12-26 15:58:49 +0000";
+lastChange = "2026-12-26 16:04:08 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15609,7 +15609,7 @@ l = 0;
 r = 0;
 s = 0;
 seven = 0;
-x = -5;
+x = 0;
 };
 "@MMK_L_o" = {
 "@MMK_R_period" = -20;
@@ -15643,7 +15643,7 @@ s = -10;
 };
 "@MMK_L_x" = {
 "@MMK_R_o" = -10;
-a = -5;
+a = 0;
 };
 A = {
 "@MMK_R_V" = -100;
@@ -15716,7 +15716,7 @@ backslash = 0;
 z = {
 "@MMK_R_o" = -10;
 "@MMK_R_v" = 0;
-a = -5;
+a = 0;
 z = 0;
 };
 };
