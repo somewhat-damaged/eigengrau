@@ -22,7 +22,9 @@ cars
 racketeering
 uzumaki
 h7g1
-l7l
+10.231.237.1
+l7l l6l
+
 ",
 "The most human color is eigengrau—the shade of gray that floods your optic nerve when you shut your eyes in the dark.
 
@@ -8726,7 +8728,7 @@ unicode = 54;
 },
 {
 glyphname = seven;
-lastChange = "2026-12-26 08:14:34 +0000";
+lastChange = "2026-12-26 08:41:19 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -8734,21 +8736,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(225,0,l),
-(247,220,o),
-(325,430,o),
-(525,670,c),
-(525,740,l),
-(25,740,l),
-(25,660,l),
-(405,660,l),
-(205,420,o),
-(141,160,o),
-(125,0,c),
+(245,0,l),
+(545,670,l),
+(545,740,l),
+(45,740,l),
+(45,660,l),
+(435,660,l),
+(139,0,l),
 );
 },
 );
-width = 550;
+width = 595;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -8756,21 +8754,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(255,0,l),
-(275,200,o),
-(355,402,o),
-(555,642,c),
-(555,740,l),
-(15,740,l),
-(15,628,l),
-(395,628,l),
-(195,388,o),
-(131,160,o),
-(115,0,c),
+(275,0,l),
+(575,642,l),
+(575,740,l),
+(35,740,l),
+(35,628,l),
+(417,628,l),
+(123,0,l),
 );
 },
 );
-width = 570;
+width = 615;
 },
 );
 unicode = 55;
