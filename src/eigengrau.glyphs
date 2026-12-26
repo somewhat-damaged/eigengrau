@@ -9,14 +9,18 @@ A neo-grotesk is supposed to be neutral, a typeface stripped of ornamentation, y
 Eigengrau is not neutral, but it hopes to stay out of your way. It does not impose itself onto the content any more than it has to; its forms are peeled-back and simplified where possible, without over-designing them into a gimmick.
 
 Eigengrau is a eulogy to the impossible promise of neutrality.
+",
+"zugzwang
+fuzzy
+ozone
+ozark
+xanax
 inexorable
-inevitable
-
-ABCDlElFlGHJKLMNOPQlRlSUVWXYZ
-1l2l3l4l5l6l7l890
-!@#`$%^l&l()[]{}
-l?l,.;:\"'‘’“”
-lane@h7g1.xyz",
+axiom
+manx
+fixing
+ozark
+",
 );
 axes = (
 {
@@ -3762,7 +3766,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-26 14:04:33 +0000";
+lastChange = "2026-12-26 16:00:48 +0000";
 layers = (
 {
 anchors = (
@@ -6076,7 +6080,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-26 14:08:32 +0000";
+lastChange = "2026-12-26 15:55:31 +0000";
 layers = (
 {
 anchors = (
@@ -7623,7 +7627,7 @@ unicode = 7809;
 {
 glyphname = x;
 kernRight = x;
-lastChange = "2026-12-26 14:10:15 +0000";
+lastChange = "2026-12-26 15:58:49 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7889,7 +7893,7 @@ unicode = 7923;
 },
 {
 glyphname = z;
-lastChange = "2026-12-25 13:45:37 +0000";
+lastChange = "2026-12-26 15:53:52 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15602,8 +15606,10 @@ E = 10;
 "@MMK_R_v" = -15;
 b = 0;
 l = 0;
+r = 0;
 s = 0;
 seven = 0;
+x = -5;
 };
 "@MMK_L_o" = {
 "@MMK_R_period" = -20;
@@ -15615,7 +15621,7 @@ k = 0;
 r = 0;
 s = 0;
 x = -10;
-z = 0;
+z = -10;
 };
 "@MMK_L_r" = {
 "@MMK_R_o" = -20;
@@ -15637,7 +15643,7 @@ s = -10;
 };
 "@MMK_L_x" = {
 "@MMK_R_o" = -10;
-a = -10;
+a = -5;
 };
 A = {
 "@MMK_R_V" = -100;
@@ -15708,8 +15714,9 @@ slash = {
 backslash = 0;
 };
 z = {
-"@MMK_R_o" = 0;
+"@MMK_R_o" = -10;
 "@MMK_R_v" = 0;
+a = -5;
 z = 0;
 };
 };
