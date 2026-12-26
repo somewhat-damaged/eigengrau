@@ -2,30 +2,6 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-"zugzwang
-photographics
-fetishism
-brutility
-resentimentality.
-eigengrau*
-ozone
-caret
-fetishism
-eszetts
-ozone
-smoothness
-stimulation
-blackout
-inexorable
-isizi
-cars
-racketeering
-uzumaki
-h7g1
-10.231.237.1
-l7l l6l
-l4l
-",
 "The most human color is eigengrau—the shade of gray that floods your optic nerve when you shut your eyes in the dark.
 
 A neo-grotesk is supposed to be neutral, a typeface stripped of ornamentation, yet no neo-grotesk truly says nothing: Helvetica has a smoothness and elegance that is in tension with its monolinear strokes and almost uniform geometry; Univers has open apertures and generous, humanist spacing—a contrast to its systematic conception and radically simple letterforms. Both of these seminal typefaces were released in 1957 and Unica would later make the ambitious attempt to morph the two into a neo-grotesk chimera.
@@ -5074,7 +5050,7 @@ unicode = 102;
 {
 glyphname = g;
 kernLeft = o;
-lastChange = "2026-12-24 13:02:57 +0000";
+lastChange = "2026-12-26 08:56:56 +0000";
 layers = (
 {
 background = {
@@ -8048,7 +8024,7 @@ unicode = 48;
 },
 {
 glyphname = one;
-lastChange = "2026-12-21 02:54:59 +0000";
+lastChange = "2026-12-26 08:56:33 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -8728,7 +8704,7 @@ unicode = 54;
 },
 {
 glyphname = seven;
-lastChange = "2026-12-26 08:41:19 +0000";
+lastChange = "2026-12-26 08:56:54 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -9950,7 +9926,9 @@ unicode = 35;
 },
 {
 glyphname = slash;
-lastChange = "2026-12-15 09:05:31 +0000";
+kernLeft = "0";
+kernRight = "0";
+lastChange = "2026-12-26 09:01:07 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -9958,14 +9936,14 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(120,-200,l),
-(400,740,l),
-(300,740,l),
-(20,-200,l),
+(115,-200,l),
+(395,740,l),
+(295,740,l),
+(15,-200,l),
 );
 },
 );
-width = 420;
+width = 410;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -9973,43 +9951,44 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(150,-200,l),
-(430,740,l),
-(290,740,l),
-(10,-200,l),
+(145,-200,l),
+(425,740,l),
+(285,740,l),
+(5,-200,l),
 );
 },
 );
-width = 440;
+width = 430;
 },
 );
 unicode = 47;
 },
 {
 glyphname = backslash;
-lastChange = "2026-12-15 09:05:34 +0000";
+kernRight = "0";
+lastChange = "2026-12-26 09:01:09 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
 shapes = (
 {
-pos = (420,0);
+pos = (410,0);
 ref = slash;
 scale = (-1,1);
 },
 );
-width = 420;
+width = 410;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
 shapes = (
 {
-pos = (440,0);
+pos = (430,0);
 ref = slash;
 scale = (-1,1);
 },
 );
-width = 440;
+width = 430;
 },
 );
 unicode = 92;
@@ -15340,6 +15319,10 @@ weightClass = 800;
 );
 kerningLTR = {
 "036C29F7-6A10-4D92-A70E-E7DCE4719B0A" = {
+"@MMK_L_0" = {
+backslash = -80;
+slash = -80;
+};
 "@MMK_L_V" = {
 "@MMK_R_o" = -60;
 A = -60;
@@ -15351,6 +15334,7 @@ E = 10;
 b = 0;
 l = 0;
 s = 0;
+seven = 0;
 };
 "@MMK_L_o" = {
 "@MMK_R_period" = -20;
@@ -15371,6 +15355,9 @@ z = 0;
 a = -20;
 i = 0;
 s = 0;
+};
+"@MMK_L_slash" = {
+"@MMK_R_slash" = -80;
 };
 "@MMK_L_v" = {
 "@MMK_R_o" = -10;
@@ -15414,7 +15401,11 @@ Y = {
 a = -100;
 u = 0;
 };
+colon = {
+slash = 0;
+};
 g = {
+one = 0;
 z = 0;
 };
 i = {
@@ -15440,6 +15431,12 @@ s = {
 a = 0;
 s = 0;
 z = 0;
+};
+seven = {
+"@MMK_R_o" = 0;
+};
+slash = {
+backslash = 0;
 };
 z = {
 "@MMK_R_o" = 0;
