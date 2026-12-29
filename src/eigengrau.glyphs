@@ -7,7 +7,10 @@ zugzwang
 zugvang
 oxidize
 ozone.
-̇ij",
+next
+text
+
+",
 );
 axes = (
 {
@@ -6104,7 +6107,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-29 02:23:54 +0000";
+lastChange = "2026-12-29 14:22:46 +0000";
 layers = (
 {
 anchors = (
@@ -7118,7 +7121,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-28 12:02:02 +0000";
+lastChange = "2026-12-29 14:21:31 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7645,7 +7648,7 @@ unicode = 7809;
 {
 glyphname = x;
 kernRight = x;
-lastChange = "2026-12-29 01:07:26 +0000";
+lastChange = "2026-12-29 14:22:47 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15670,7 +15673,7 @@ a = 0;
 k = 0;
 r = 0;
 s = 0;
-x = -20;
+x = -30;
 z = -10;
 };
 "@MMK_L_r" = {
@@ -15693,7 +15696,8 @@ a = -20;
 s = -10;
 };
 "@MMK_L_x" = {
-"@MMK_R_o" = -20;
+"@MMK_R_o" = -30;
+"@MMK_R_t" = -10;
 a = 0;
 };
 A = {
@@ -15783,7 +15787,7 @@ backslash = -150;
 "@MMK_L_o" = {
 "@MMK_R_t" = -20;
 "@MMK_R_v" = 0;
-x = -30;
+x = -40;
 z = -10;
 };
 "@MMK_L_r" = {
@@ -15797,7 +15801,8 @@ s = -10;
 a = -20;
 };
 "@MMK_L_x" = {
-"@MMK_R_o" = -30;
+"@MMK_R_o" = -40;
+"@MMK_R_t" = -20;
 };
 k = {
 "@MMK_R_o" = -30;
