@@ -8,7 +8,7 @@ zugvang
 oxidize
 ozone.
 next
-text
+textual
 Y
 
 ",
@@ -7122,7 +7122,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-29 14:27:47 +0000";
+lastChange = "2026-12-29 19:51:27 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15698,7 +15698,7 @@ s = -10;
 };
 "@MMK_L_x" = {
 "@MMK_R_o" = -20;
-"@MMK_R_t" = 0;
+"@MMK_R_t" = -10;
 a = 0;
 };
 A = {
@@ -15803,7 +15803,7 @@ a = -20;
 };
 "@MMK_L_x" = {
 "@MMK_R_o" = -30;
-"@MMK_R_t" = 0;
+"@MMK_R_t" = -10;
 };
 k = {
 "@MMK_R_o" = -30;
