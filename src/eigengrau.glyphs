@@ -4708,7 +4708,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-29 02:21:57 +0000";
+lastChange = "2026-12-29 02:23:51 +0000";
 layers = (
 {
 anchors = (
@@ -6067,7 +6067,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-29 02:22:01 +0000";
+lastChange = "2026-12-29 02:23:54 +0000";
 layers = (
 {
 anchors = (
@@ -7874,7 +7874,7 @@ unicode = 7923;
 },
 {
 glyphname = z;
-lastChange = "2026-12-29 02:22:12 +0000";
+lastChange = "2026-12-29 02:23:56 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15717,7 +15717,7 @@ backslash = -150;
 "@MMK_R_t" = -20;
 "@MMK_R_v" = 0;
 x = -30;
-z = -20;
+z = -10;
 };
 "@MMK_L_r" = {
 "@MMK_R_o" = -20;
@@ -15745,7 +15745,7 @@ slash = {
 backslash = 0;
 };
 z = {
-"@MMK_R_o" = -20;
+"@MMK_R_o" = -10;
 "@MMK_R_v" = -10;
 };
 };
