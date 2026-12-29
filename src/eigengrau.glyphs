@@ -9,6 +9,7 @@ oxidize
 ozone.
 next
 text
+Y
 
 ",
 );
@@ -3497,7 +3498,7 @@ unicode = 88;
 },
 {
 glyphname = Y;
-lastChange = "2026-12-26 14:18:51 +0000";
+lastChange = "2026-12-29 14:27:08 +0000";
 layers = (
 {
 anchors = (
@@ -3523,7 +3524,7 @@ nodes = (
 (395,300,l),
 (665,740,l),
 (545,740,l),
-(345,380,l),
+(345,390,l),
 (145,740,l),
 (25,740,l),
 (295,300,l),
@@ -3557,7 +3558,7 @@ nodes = (
 (430,300,l),
 (700,740,l),
 (532,740,l),
-(360,412,l),
+(360,426,l),
 (188,740,l),
 (20,740,l),
 (290,300,l),
@@ -6107,7 +6108,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-29 14:22:46 +0000";
+lastChange = "2026-12-29 14:24:44 +0000";
 layers = (
 {
 anchors = (
@@ -7121,7 +7122,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-29 14:21:31 +0000";
+lastChange = "2026-12-29 14:27:47 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7648,7 +7649,7 @@ unicode = 7809;
 {
 glyphname = x;
 kernRight = x;
-lastChange = "2026-12-29 14:22:47 +0000";
+lastChange = "2026-12-29 14:24:45 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15673,7 +15674,7 @@ a = 0;
 k = 0;
 r = 0;
 s = 0;
-x = -30;
+x = -20;
 z = -10;
 };
 "@MMK_L_r" = {
@@ -15696,8 +15697,8 @@ a = -20;
 s = -10;
 };
 "@MMK_L_x" = {
-"@MMK_R_o" = -30;
-"@MMK_R_t" = -10;
+"@MMK_R_o" = -20;
+"@MMK_R_t" = 0;
 a = 0;
 };
 A = {
@@ -15787,7 +15788,7 @@ backslash = -150;
 "@MMK_L_o" = {
 "@MMK_R_t" = -20;
 "@MMK_R_v" = 0;
-x = -40;
+x = -30;
 z = -10;
 };
 "@MMK_L_r" = {
@@ -15801,8 +15802,8 @@ s = -10;
 a = -20;
 };
 "@MMK_L_x" = {
-"@MMK_R_o" = -40;
-"@MMK_R_t" = -20;
+"@MMK_R_o" = -30;
+"@MMK_R_t" = 0;
 };
 k = {
 "@MMK_R_o" = -30;
