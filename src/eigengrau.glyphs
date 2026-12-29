@@ -4,6 +4,7 @@
 DisplayStrings = (
 "inexorable
 zugzwang
+zugvang
 ",
 );
 axes = (
@@ -7392,7 +7393,7 @@ unicode = 118;
 glyphname = w;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-26 03:13:40 +0000";
+lastChange = "2026-12-29 01:10:35 +0000";
 layers = (
 {
 anchors = (
@@ -15697,7 +15698,7 @@ backslash = 0;
 };
 z = {
 "@MMK_R_o" = -10;
-"@MMK_R_v" = 0;
+"@MMK_R_v" = -10;
 a = 0;
 z = 0;
 };
@@ -15740,6 +15741,9 @@ s = {
 };
 slash = {
 backslash = 0;
+};
+z = {
+"@MMK_R_v" = -10;
 };
 };
 };
