@@ -27,7 +27,8 @@ France
 French
 ‘’ '\"test\" “test”
 Singapore
-tart",
+tart
+kK",
 );
 axes = (
 {
@@ -1661,7 +1662,7 @@ unicode = 74;
 },
 {
 glyphname = K;
-lastChange = "2026-12-27 12:49:41 +0000";
+lastChange = "2026-12-30 12:31:07 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -1670,7 +1671,7 @@ shapes = (
 closed = 1;
 nodes = (
 (615,0,l),
-(285,400,l),
+(295,400,l),
 (595,740,l),
 (475,740,l),
 (175,400,l),
@@ -5731,7 +5732,7 @@ unicode = 567;
 {
 glyphname = k;
 kernRight = x;
-lastChange = "2026-12-30 12:22:29 +0000";
+lastChange = "2026-12-30 12:30:32 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -5740,7 +5741,7 @@ shapes = (
 closed = 1;
 nodes = (
 (515,0,l),
-(285,280,l),
+(295,280,l),
 (505,520,l),
 (385,520,l),
 (175,280,l),
