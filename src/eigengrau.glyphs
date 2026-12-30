@@ -2,7 +2,14 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-"ȷtlfl",
+"ȷtlfl
+
+hearty
+ratty
+tattered
+barracks
+aperture
+apart",
 );
 axes = (
 {
@@ -3748,7 +3755,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-29 08:22:51 +0000";
+lastChange = "2026-12-30 09:40:42 +0000";
 layers = (
 {
 anchors = (
@@ -5579,7 +5586,7 @@ unicode = 307;
 },
 {
 glyphname = j;
-lastChange = "2026-12-30 06:38:47 +0000";
+lastChange = "2026-12-30 09:38:05 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -5619,7 +5626,7 @@ shapes = (
 ref = jdotless;
 },
 {
-pos = (-22,0);
+pos = (-25,0);
 ref = dotaccentcomb;
 },
 );
@@ -7113,7 +7120,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = r;
-lastChange = "2026-12-30 06:44:16 +0000";
+lastChange = "2026-12-30 09:39:21 +0000";
 layers = (
 {
 background = {
@@ -7716,7 +7723,7 @@ unicode = 120;
 glyphname = y;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-28 11:57:42 +0000";
+lastChange = "2026-12-30 09:41:29 +0000";
 layers = (
 {
 anchors = (
@@ -15692,9 +15699,9 @@ z = -10;
 "@MMK_L_r" = {
 "@MMK_R_o" = -20;
 "@MMK_R_period" = -60;
-"@MMK_R_t" = -10;
-"@MMK_R_v" = 0;
-a = -20;
+"@MMK_R_t" = 0;
+"@MMK_R_v" = -10;
+a = -10;
 i = 0;
 s = -10;
 };
@@ -15807,7 +15814,8 @@ z = -10;
 "@MMK_L_r" = {
 "@MMK_R_o" = -20;
 "@MMK_R_t" = -10;
-a = -20;
+"@MMK_R_v" = -10;
+a = -10;
 s = -10;
 };
 "@MMK_L_v" = {
