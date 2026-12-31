@@ -7157,7 +7157,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = t;
-lastChange = "2026-12-31 04:52:31 +0000";
+lastChange = "2026-12-31 08:30:50 +0000";
 layers = (
 {
 background = {
@@ -15741,7 +15741,7 @@ s = -10;
 };
 "@MMK_L_t" = {
 "@MMK_R_o" = -20;
-"@MMK_R_t" = -20;
+"@MMK_R_t" = -10;
 a = -10;
 };
 "@MMK_L_v" = {
@@ -15857,7 +15857,7 @@ s = -10;
 };
 "@MMK_L_t" = {
 "@MMK_R_o" = -20;
-"@MMK_R_t" = -20;
+"@MMK_R_t" = -10;
 a = -10;
 };
 "@MMK_L_v" = {
