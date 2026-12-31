@@ -2,17 +2,8 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-"normalization
-inexorable
-avarice
-enviable
-derivation
-sovereign
-slovakia
-Stick
-NIL-SPEC
-",
-"$€¥Yolo£",
+"$€¥Yolo£
+ȷj",
 );
 axes = (
 {
@@ -5589,7 +5580,7 @@ unicode = 307;
 },
 {
 glyphname = j;
-lastChange = "2026-12-30 09:38:05 +0000";
+lastChange = "2026-12-31 13:13:00 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -5611,7 +5602,7 @@ shapes = (
 ref = jdotless;
 },
 {
-pos = (-25,0);
+pos = (-20,0);
 ref = dotaccentcomb;
 },
 );
@@ -5641,7 +5632,7 @@ unicode = 106;
 },
 {
 glyphname = jdotless;
-lastChange = "2026-12-30 06:44:25 +0000";
+lastChange = "2026-12-31 13:13:00 +0000";
 layers = (
 {
 anchors = (
@@ -5680,11 +5671,11 @@ width = 250;
 anchors = (
 {
 name = bottom;
-pos = (125,-200);
+pos = (130,-200);
 },
 {
 name = top;
-pos = (125,520);
+pos = (130,520);
 },
 );
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
