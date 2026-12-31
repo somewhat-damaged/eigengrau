@@ -2,51 +2,13 @@
 .appVersion = "4108";
 .formatVersion = 4;
 DisplayStrings = (
-"atavistic
-rapture
-avarice
-envy
-fetch
-fetishist
-fletcher
-few
-ovarian
-kosovo
-envy
-flechette
-fincher
-finder's keeper's
-fake
-take
-bake
-borrows,
-fallen,
-noro,
-marrow,
-valv,
-Yet
-Yale
-Yurt
-Yngvie
-Hurt
-kitsch
-Rockwell
-Muller-Brockman
-western
-invested
+"normalization
 inexorable
-ovarian
-vowels
-zugzwang
-envy
-naval
-navel
-xanax
-tittle
-veritas
-New York
-hovercraft
-THE WEBSITE",
+avarice
+derivation
+sovereign
+slovakia
+Stick",
 );
 axes = (
 {
@@ -3792,7 +3754,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-31 05:22:34 +0000";
+lastChange = "2026-12-31 09:29:13 +0000";
 layers = (
 {
 anchors = (
@@ -4748,7 +4710,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-31 05:23:13 +0000";
+lastChange = "2026-12-31 09:28:33 +0000";
 layers = (
 {
 anchors = (
@@ -6143,7 +6105,7 @@ unicode = 241;
 glyphname = o;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-31 05:21:57 +0000";
+lastChange = "2026-12-31 09:27:32 +0000";
 layers = (
 {
 anchors = (
@@ -7157,7 +7119,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = t;
-lastChange = "2026-12-31 08:30:50 +0000";
+lastChange = "2026-12-31 09:30:09 +0000";
 layers = (
 {
 background = {
@@ -7446,7 +7408,7 @@ unicode = 249;
 glyphname = v;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-31 05:22:46 +0000";
+lastChange = "2026-12-31 09:28:35 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7705,7 +7667,7 @@ unicode = 7809;
 {
 glyphname = x;
 kernRight = x;
-lastChange = "2026-12-31 04:36:47 +0000";
+lastChange = "2026-12-31 09:27:33 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -15729,7 +15691,7 @@ Y = -100;
 a = 0;
 k = 0;
 r = 0;
-x = -10;
+x = -15;
 z = -10;
 };
 "@MMK_L_r" = {
@@ -15748,11 +15710,11 @@ a = -10;
 "@MMK_R_o" = -10;
 "@MMK_R_period" = -80;
 "@MMK_R_t" = -5;
-a = -20;
+a = -15;
 s = -10;
 };
 "@MMK_L_x" = {
-"@MMK_R_o" = -10;
+"@MMK_R_o" = -15;
 "@MMK_R_t" = -10;
 "@MMK_R_v" = -10;
 a = 0;
@@ -15777,6 +15739,7 @@ R = {
 "@MMK_R_o" = -10;
 };
 S = {
+"@MMK_R_t" = -10;
 L = 0;
 };
 T = {
@@ -15831,7 +15794,7 @@ backslash = 0;
 z = {
 "@MMK_R_o" = -10;
 "@MMK_R_v" = -10;
-a = 0;
+a = -5;
 z = 0;
 };
 };
@@ -15869,6 +15832,9 @@ a = -20;
 "@MMK_R_t" = -10;
 "@MMK_R_v" = -10;
 };
+S = {
+"@MMK_R_t" = -10;
+};
 Y = {
 "@MMK_R_o" = -120;
 a = -120;
@@ -15890,6 +15856,7 @@ backslash = 0;
 z = {
 "@MMK_R_o" = -10;
 "@MMK_R_v" = -10;
+a = -10;
 };
 };
 };
