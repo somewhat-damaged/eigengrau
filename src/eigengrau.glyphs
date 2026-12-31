@@ -41,7 +41,11 @@ zugzwang
 envy
 naval
 navel
-xanax",
+xanax
+tittle
+veritas
+New York
+hovercraft",
 );
 axes = (
 {
@@ -3787,7 +3791,7 @@ unicode = 90;
 {
 glyphname = a;
 kernRight = n;
-lastChange = "2026-12-31 04:36:59 +0000";
+lastChange = "2026-12-31 04:54:59 +0000";
 layers = (
 {
 anchors = (
@@ -4743,7 +4747,7 @@ unicode = 240;
 glyphname = e;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-31 04:33:39 +0000";
+lastChange = "2026-12-31 04:54:03 +0000";
 layers = (
 {
 anchors = (
@@ -7152,7 +7156,7 @@ unicode = 223;
 glyphname = t;
 kernLeft = t;
 kernRight = t;
-lastChange = "2026-12-30 12:21:40 +0000";
+lastChange = "2026-12-31 04:52:31 +0000";
 layers = (
 {
 background = {
@@ -7441,7 +7445,7 @@ unicode = 249;
 glyphname = v;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-31 04:35:13 +0000";
+lastChange = "2026-12-31 04:54:45 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7486,7 +7490,7 @@ unicode = 118;
 glyphname = w;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-31 04:36:22 +0000";
+lastChange = "2026-12-31 04:53:12 +0000";
 layers = (
 {
 anchors = (
@@ -15708,7 +15712,7 @@ E = 10;
 };
 "@MMK_L_n" = {
 "@MMK_R_t" = -10;
-"@MMK_R_v" = -10;
+"@MMK_R_v" = -20;
 b = 0;
 l = 0;
 r = 0;
@@ -15719,7 +15723,7 @@ x = 0;
 "@MMK_L_o" = {
 "@MMK_R_period" = -20;
 "@MMK_R_t" = -20;
-"@MMK_R_v" = -10;
+"@MMK_R_v" = -20;
 Y = -100;
 a = 0;
 k = 0;
@@ -15736,11 +15740,11 @@ s = -10;
 };
 "@MMK_L_t" = {
 "@MMK_R_o" = -20;
-"@MMK_R_t" = -10;
+"@MMK_R_t" = -20;
 a = -10;
 };
 "@MMK_L_v" = {
-"@MMK_R_o" = -10;
+"@MMK_R_o" = -20;
 "@MMK_R_period" = -80;
 "@MMK_R_t" = -5;
 a = -20;
@@ -15841,7 +15845,7 @@ backslash = -150;
 };
 "@MMK_L_o" = {
 "@MMK_R_t" = -20;
-"@MMK_R_v" = -20;
+"@MMK_R_v" = -30;
 x = -20;
 z = -10;
 };
@@ -15852,12 +15856,12 @@ s = -10;
 };
 "@MMK_L_t" = {
 "@MMK_R_o" = -20;
-"@MMK_R_t" = -10;
+"@MMK_R_t" = -20;
 a = -10;
 };
 "@MMK_L_v" = {
-"@MMK_R_o" = -20;
-a = -30;
+"@MMK_R_o" = -30;
+a = -20;
 };
 "@MMK_L_x" = {
 "@MMK_R_o" = -20;
