@@ -9,7 +9,10 @@ enviable
 derivation
 sovereign
 slovakia
-Stick",
+Stick
+NIL-SPEC
+",
+"$€¥Yolo£",
 );
 axes = (
 {
@@ -10133,7 +10136,7 @@ metricRight = o;
 },
 {
 glyphname = hyphen;
-lastChange = "2026-12-14 09:27:12 +0000";
+lastChange = "2026-12-31 13:08:38 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -12948,7 +12951,7 @@ unicode = 8364;
 },
 {
 glyphname = sterling;
-lastChange = "2026-12-21 11:10:50 +0000";
+lastChange = "2026-12-31 13:09:37 +0000";
 layers = (
 {
 guides = (
@@ -12958,6 +12961,17 @@ pos = (50,552);
 },
 );
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(525,0,l),
+(525,80,l),
+(25,80,l),
+(25,0,l),
+);
+},
+);
 width = 580;
 },
 {
@@ -13012,7 +13026,7 @@ unicode = 8361;
 },
 {
 glyphname = yen;
-lastChange = "2026-12-17 15:56:05 +0000";
+lastChange = "2026-12-31 13:11:26 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -13023,23 +13037,23 @@ ref = Y;
 {
 closed = 1;
 nodes = (
-(515,300,l),
-(515,380,l),
-(135,380,l),
-(135,300,l),
+(535,300,l),
+(535,380,l),
+(155,380,l),
+(155,300,l),
 );
 },
 {
 closed = 1;
 nodes = (
-(515,160,l),
-(515,240,l),
-(135,240,l),
-(135,160,l),
+(535,160,l),
+(535,240,l),
+(155,240,l),
+(155,160,l),
 );
 },
 );
-width = 660;
+width = 690;
 },
 {
 layerId = "A3ABF7C4-35DE-4FE3-823E-C032EBAAA8AB";
@@ -13050,25 +13064,27 @@ ref = Y;
 {
 closed = 1;
 nodes = (
-(555,300,l),
-(555,390,l),
-(135,390,l),
-(135,300,l),
+(570,300,l),
+(570,390,l),
+(150,390,l),
+(150,300,l),
 );
 },
 {
 closed = 1;
 nodes = (
-(555,166,l),
-(555,256,l),
-(135,256,l),
-(135,166,l),
+(570,166,l),
+(570,256,l),
+(150,256,l),
+(150,166,l),
 );
 },
 );
-width = 690;
+width = 720;
 },
 );
+metricLeft = Y;
+metricRight = Y;
 unicode = 165;
 },
 {
@@ -15731,6 +15747,7 @@ r = 0;
 L = {
 A = 0;
 AE = 0;
+hyphen = -80;
 };
 P = {
 "@MMK_R_o" = -30;
