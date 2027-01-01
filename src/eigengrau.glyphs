@@ -7533,7 +7533,7 @@ unicode = 119;
 },
 {
 glyphname = wacute;
-lastChange = "2027-01-01 08:46:33 +0000";
+lastChange = "2027-01-01 12:48:53 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7555,18 +7555,18 @@ shapes = (
 ref = w;
 },
 {
-pos = (259,0);
+pos = (254,0);
 ref = acutecomb;
 },
 );
-width = 820;
+width = 810;
 },
 );
 unicode = 7811;
 },
 {
 glyphname = wcircumflex;
-lastChange = "2027-01-01 08:46:33 +0000";
+lastChange = "2027-01-01 12:48:53 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7588,18 +7588,18 @@ shapes = (
 ref = w;
 },
 {
-pos = (260,0);
+pos = (255,0);
 ref = circumflexcomb;
 },
 );
-width = 820;
+width = 810;
 },
 );
 unicode = 373;
 },
 {
 glyphname = wdieresis;
-lastChange = "2027-01-01 08:46:33 +0000";
+lastChange = "2027-01-01 12:48:53 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7621,18 +7621,18 @@ shapes = (
 ref = w;
 },
 {
-pos = (260,0);
+pos = (255,0);
 ref = dieresiscomb;
 },
 );
-width = 820;
+width = 810;
 },
 );
 unicode = 7813;
 },
 {
 glyphname = wgrave;
-lastChange = "2027-01-01 08:46:33 +0000";
+lastChange = "2027-01-01 12:48:53 +0000";
 layers = (
 {
 layerId = "036C29F7-6A10-4D92-A70E-E7DCE4719B0A";
@@ -7654,11 +7654,11 @@ shapes = (
 ref = w;
 },
 {
-pos = (260,0);
+pos = (255,0);
 ref = gravecomb;
 },
 );
-width = 820;
+width = 810;
 },
 );
 unicode = 7809;
@@ -12946,7 +12946,7 @@ unicode = 8364;
 },
 {
 glyphname = sterling;
-lastChange = "2026-12-31 13:26:33 +0000";
+lastChange = "2027-01-01 12:50:01 +0000";
 layers = (
 {
 guides = (
@@ -12964,18 +12964,23 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(50,0,l),
 (570,0,l),
 (570,80,l),
-(181,80,l),
-(223,112,o),
-(250,169,o),
+(50,80,l),
+(50,0,l),
+);
+},
+{
+closed = 1;
+nodes = (
+(150,40,o),
+(250,70,o),
 (250,280,cs),
 (250,310,l),
 (490,310,l),
 (490,390,l),
 (250,390,l),
-(250,482,ls),
+(250,522,ls),
 (250,622,o),
 (290,672,o),
 (360,672,cs),
@@ -12988,7 +12993,7 @@ nodes = (
 (360,752,cs),
 (240,752,o),
 (150,682,o),
-(150,482,cs),
+(150,522,cs),
 (150,390,l),
 (50,390,l),
 (50,310,l),
